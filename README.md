@@ -36,7 +36,7 @@ I am deeply interested in autonomous driving and robotics, as well as ML/DL and 
 <td width="50%" valign="top">
 
 #### 📊 [AI Usage Widget](https://github.com/do-gongil/ai-usage-widget)
-Windows tray icon + always-on-top widget showing Claude Code / Codex 5-hour and weekly usage limits at a glance. Mini mode, global hotkey, and live sync through Claude Code's status line.
+Unofficial Windows 10/11 tray icon + always-on-top PiP widget for Claude Code / Codex 5-hour and weekly usage limits. Mini mode (Ctrl+Alt+U), live sync through Claude Code's status line, 429 backoff, and the last value kept when a fetch fails.
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WinUI 3](https://img.shields.io/badge/WinUI%203-0078D4?style=flat-square)
@@ -48,7 +48,7 @@ Windows tray icon + always-on-top widget showing Claude Code / Codex 5-hour and 
 <td width="50%" valign="top">
 
 #### 🎵 [Spotify Curator](https://github.com/do-gongil/spotify-curator)
-Claude Code plugin that curates Spotify playlists: genre picks, playlists from a prompt, similarity-based mix/split, listening reports, and playlist extension — every track verified against Spotify search.
+Claude Code plugin that curates Spotify playlists — genre picks, playlists from a prompt, similarity mix/split, reports, and extensions. Skills drive a dependency-free Python CLI over the Spotify Web API (PKCE) and Last.fm genre tags; every suggested track is verified against Spotify search.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Spotify API](https://img.shields.io/badge/Spotify%20Web%20API-1DB954?style=flat-square&logo=spotify&logoColor=white)
@@ -62,7 +62,7 @@ Claude Code plugin that curates Spotify playlists: genre picks, playlists from a
 <td width="50%" valign="top">
 
 #### 🎬 [ManimGL Agent Skill](https://github.com/do-gongil/manimgl-skill)
-Agent skill for explanatory animations with 3Blue1Brown's ManimGL (not Manim CE) — environment doctor, project scaffolding, and pre-render frame snapshots. Works with Claude Code, Codex, and Copilot.
+Agent skill for explanatory animations with 3Blue1Brown's ManimGL (not Manim CE) — environment doctor → scene outline → pre-render frame snapshots → final render. Works with Claude Code, Codex, Copilot, and other Agent Skills clients.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![ManimGL](https://img.shields.io/badge/ManimGL-333?style=flat-square)
@@ -74,7 +74,7 @@ Agent skill for explanatory animations with 3Blue1Brown's ManimGL (not Manim CE)
 <td width="50%" valign="top">
 
 #### ♟️ [Chess Opening Trainer](https://github.com/do-gongil/chess-opening-trainer)
-Study chess openings as move trees — animated opening previews as you play, drilling, optional local Stockfish analysis, Korean/English UI. 52 openings, no install needed.
+Study chess openings as move trees — opening previews as you play, explore/edit/drill modes, optional local Stockfish analysis, Korean/English UI. 52 openings (white 27 · black 25), saved in the browser, no install needed.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -93,7 +93,7 @@ Study chess openings as move trees — animated opening previews as you play, dr
 <td width="50%" valign="top">
 
 #### 🛣️ [HL FMA — VTD Simulation](https://github.com/do-gongil/IVH-VTD-controller)
-Autonomous driving controller built from scratch — OpenDRIVE HD map parsing, lane-level path planning, Pure Pursuit lateral control, and a behavior state machine.<br>
+Autonomous driving controller for the VTD simulator, built from scratch — TCP lock-step at 20 Hz, OpenDRIVE HD map parsing, lane-level route planning, Pure Pursuit lateral control with speed profiles, and a behavior state machine.<br>
 🏆 **한라대학교 SW중심대학사업단장상 [장려상]**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -106,7 +106,7 @@ Autonomous driving controller built from scratch — OpenDRIVE HD map parsing, l
 <td width="50%" valign="top">
 
 #### 🏎️ [AWS DeepRacer 2025](https://github.com/do-gongil/AWS-Deepracer)
-Racing-line-following reward function with computed racing lines and speed profiles for the qualifier (Spain) and final (Smile Speedway) tracks.<br>
+Optimal racing lines (coordinates, target speed, segment time) baked into the reward function for the qualifier (Spain) and final (Smile Speedway) tracks; reward from racing-line distance, speed gap, heading, and projected lap time.<br>
 🏆 **Qualifier 25th · Final 11th**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -120,7 +120,7 @@ Racing-line-following reward function with computed racing lines and speed profi
 <td width="50%" valign="top">
 
 #### 🚙 [AutoRace 2024](https://github.com/do-gongil/Autorace-COShow)
-1/10-scale autonomous racing stack — sliding-window lane detection, LiDAR clustering obstacle avoidance, and AR marker missions.<br>
+1/10-scale autonomous racing stack — sliding-window lane following, LiDAR-based cone slalom, blocker and rotary handling, and AR-marker lane selection, decided by one priority state machine without maps or localization.<br>
 🏆 **COSS 협의회장상 (4th of 20 teams)** · [News (전자신문)](https://www.etnews.com/20241125000390)
 
 ![ROS](https://img.shields.io/badge/ROS%20Noetic-22314E?style=flat-square&logo=ros&logoColor=white)
@@ -149,9 +149,9 @@ ROS Noetic package for a mecanum-wheel AGV — IR line tracing with PID, ultraso
 
 | Project | Description | Stack |
 |---|---|---|
-| [**VL53L8CX Depth Sensing**](https://github.com/do-gongil/vl53l8cx-tof) | ESP32-S3 firmware for the 8×8 ToF sensor + real-time serial heatmap viewer | `C++` `ESP32-S3` `PlatformIO` `I2C` |
-| [**3D Object Reconstruction**](https://github.com/do-gongil/3D_Object_Reconstruction) *(fork)* | RGB-D reconstruction (feature/ICP registration, pose graph) ported from RealSense D415 to Orbbec Gemini 335L | `Open3D` `OpenCV` `ICP` |
-| [**Screen Pair Finder**](https://github.com/do-gongil/pair-finder) | Captures a game-screen ROI in real time and highlights matching icon pairs | `OpenCV` `Template Matching` |
+| [**VL53L8CX Depth Sensing**](https://github.com/do-gongil/vl53l8cx-tof) | ESP32-S3 firmware for the 8×8 ToF sensor (I2C) streaming frames over serial to a real-time Python heatmap viewer | `C++` `ESP32-S3` `PlatformIO` `I2C` |
+| [**3D Object Reconstruction**](https://github.com/do-gongil/3D_Object_Reconstruction) *(fork)* | Multi-view RGB-D reconstruction — SIFT/ORB/LoFTR + RANSAC initial alignment, point-to-plane ICP, pose graph optimization — ported from RealSense D415 to Orbbec Gemini 335L | `Open3D` `OpenCV` `ICP` |
+| [**Screen Pair Finder**](https://github.com/do-gongil/pair-finder) | Captures a matching-game screen in real time, detects icons with HoughCircles, and rings the most similar pair via template matching | `OpenCV` `Template Matching` |
 
 ## 🎓 Background
 
