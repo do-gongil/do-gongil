@@ -22,7 +22,7 @@ I am deeply interested in autonomous driving and robotics, as well as ML/DL and 
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,cs,ts,react,vite,ros,opencv,sklearn,linux,windows,git" alt="Python, C++, C#, TypeScript, React, Vite, ROS, OpenCV, scikit-learn, Linux, Windows, Git">
+  <img src="https://skillicons.dev/icons?i=py,cpp,cs,ros,opencv,sklearn,linux,git" alt="Python, C++, C#, ROS, OpenCV, scikit-learn, Linux, Git">
 </p>
 
 `NumPy` · `pandas` · `Open3D` · `WinUI 3` · `PlatformIO` · `Gazebo` · `Claude Code` · `Codex`
