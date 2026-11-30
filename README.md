@@ -12,10 +12,10 @@
 
 I am deeply interested in autonomous driving and robotics, as well as ML/DL and the use of agents in AI. I want to do research that will move the world forward.
 
-- 🎓 Mechatronics Engineering @ **Kangwon National University**
-- 🔬 Undergraduate Research Assistant @ **Digital Health Biophotonics Lab**
-- 🏁 AWS DeepRacer Championship 2025 — **final 11th**
-- 🛍️ Shipping a Windows app on the **Microsoft Store**
+- Mechatronics Engineering @ **Kangwon National University**
+- Undergraduate Research Assistant @ **Digital Health Biophotonics Lab**
+- AWS DeepRacer Championship 2025 — **final 11th**
+- Shipping a Windows app on the **Microsoft Store**
 
 **Research Topics** &nbsp;`Autonomous Driving` · `Robotics` · `Computer Vision` · `ML/DL` · `Embedded Systems` · `Agent Skills`
 
@@ -94,7 +94,7 @@ Study chess openings as move trees — opening previews as you play, explore/edi
 
 #### [HL FMA — VTD Simulation](https://github.com/do-gongil/IVH-VTD-controller)
 Autonomous driving controller for the VTD simulator, built from scratch — TCP lock-step at 20 Hz, OpenDRIVE HD map parsing, lane-level route planning, Pure Pursuit lateral control with speed profiles, and a behavior state machine.<br>
-🏆 **한라대학교 SW중심대학사업단장상 [장려상]**
+**한라대학교 SW중심대학사업단장상 [장려상]**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![OpenDRIVE](https://img.shields.io/badge/OpenDRIVE-555?style=flat-square)
@@ -107,7 +107,7 @@ Autonomous driving controller for the VTD simulator, built from scratch — TCP 
 
 #### [AWS DeepRacer 2025](https://github.com/do-gongil/AWS-Deepracer)
 Optimal racing lines (coordinates, target speed, segment time) baked into the reward function for the qualifier (Spain) and final (Smile Speedway) tracks; reward from racing-line distance, speed gap, heading, and projected lap time.<br>
-🏆 **Qualifier 25th · Final 11th**
+**Qualifier 25th · Final 11th**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![RL](https://img.shields.io/badge/Reinforcement%20Learning-FF9900?style=flat-square)
@@ -121,7 +121,7 @@ Optimal racing lines (coordinates, target speed, segment time) baked into the re
 
 #### [AutoRace 2024](https://github.com/do-gongil/Autorace-COShow)
 1/10-scale autonomous racing stack — sliding-window lane following, LiDAR-based cone slalom, blocker and rotary handling, and AR-marker lane selection, decided by one priority state machine without maps or localization.<br>
-🏆 **COSS 협의회장상 (4th of 20 teams)** · [News (전자신문)](https://www.etnews.com/20241125000390)
+**COSS 협의회장상 (4th of 20 teams)** · [News (전자신문)](https://www.etnews.com/20241125000390)
 
 ![ROS](https://img.shields.io/badge/ROS%20Noetic-22314E?style=flat-square&logo=ros&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
@@ -166,13 +166,13 @@ ROS Noetic package for a mecanum-wheel AGV — IR line tracing with PID, ultraso
 
 | Year | |
 |---|---|
-| **2026** | 🥇 HL FMA [Simulation] — **한라대학교 SW중심대학사업단장상 [장려상]** ([repo](https://github.com/do-gongil/IVH-VTD-controller)) |
-| | 📄 (사)국제차세대융합기술학회 학부논문경진대회 — **우수논문상** |
-| | 📜 DSAC 2급 |
-| **2025** | 🏎️ AWS DeepRacer Championship — **본선 11위** ([repo](https://github.com/do-gongil/AWS-Deepracer)) |
-| **2024** | 🥇 Autorace 2024 스케일카 자율주행 경진대회 — **COSS 협의회장상** ([repo](https://github.com/do-gongil/Autorace-COShow) · [news](https://www.etnews.com/20241125000390)) |
-| | 🚗 SEA:ME Hackathon 참여 |
-| | 📜 자동차정비산업기사 |
-| **2021** | 📜 자동차정비기능사 |
+| **2026** | HL FMA [Simulation] — **한라대학교 SW중심대학사업단장상 [장려상]** ([repo](https://github.com/do-gongil/IVH-VTD-controller)) |
+| | (사)국제차세대융합기술학회 학부논문경진대회 — **우수논문상** |
+| | DSAC 2급 |
+| **2025** | AWS DeepRacer Championship — **본선 11위** ([repo](https://github.com/do-gongil/AWS-Deepracer)) |
+| **2024** | Autorace 2024 스케일카 자율주행 경진대회 — **COSS 협의회장상** ([repo](https://github.com/do-gongil/Autorace-COShow) · [news](https://www.etnews.com/20241125000390)) |
+| | SEA:ME Hackathon 참여 |
+| | 자동차정비산업기사 |
+| **2021** | 자동차정비기능사 |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a5298,100:1e3c72&height=100&section=footer" alt="" width="100%">
