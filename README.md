@@ -8,7 +8,7 @@
 
 </div>
 
-## 👋 About
+## About
 
 I am deeply interested in autonomous driving and robotics, as well as ML/DL and the use of agents in AI. I want to do research that will move the world forward.
 
@@ -19,7 +19,7 @@ I am deeply interested in autonomous driving and robotics, as well as ML/DL and 
 
 **Research Topics** &nbsp;`Autonomous Driving` · `Robotics` · `Computer Vision` · `ML/DL` · `Embedded Systems` · `Agent Skills`
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,cpp,cs,ros,opencv,sklearn,linux,git" alt="Python, C++, C#, ROS, OpenCV, scikit-learn, Linux, Git">
@@ -27,15 +27,15 @@ I am deeply interested in autonomous driving and robotics, as well as ML/DL and 
 
 `NumPy` · `pandas` · `Open3D` · `WinUI 3` · `PlatformIO` · `Gazebo` · `Claude Code` · `Codex`
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🧰 Products & Developer Tools
+### Products & Developer Tools
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 📊 [AI Usage Widget](https://github.com/do-gongil/ai-usage-widget)
+#### [AI Usage Widget](https://github.com/do-gongil/ai-usage-widget)
 Unofficial Windows 10/11 tray icon + always-on-top PiP widget for Claude Code / Codex 5-hour and weekly usage limits. Mini mode (Ctrl+Alt+U), live sync through Claude Code's status line, 429 backoff, and the last value kept when a fetch fails.
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -47,7 +47,7 @@ Unofficial Windows 10/11 tray icon + always-on-top PiP widget for Claude Code / 
 </td>
 <td width="50%" valign="top">
 
-#### 🎵 [Spotify Curator](https://github.com/do-gongil/spotify-curator)
+#### [Spotify Curator](https://github.com/do-gongil/spotify-curator)
 Claude Code plugin that curates Spotify playlists — genre picks, playlists from a prompt, similarity mix/split, reports, and extensions. Skills drive a dependency-free Python CLI over the Spotify Web API (PKCE) and Last.fm genre tags; every suggested track is verified against Spotify search.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -61,7 +61,7 @@ Claude Code plugin that curates Spotify playlists — genre picks, playlists fro
 <tr>
 <td width="50%" valign="top">
 
-#### 🎬 [ManimGL Agent Skill](https://github.com/do-gongil/manimgl-skill)
+#### [ManimGL Agent Skill](https://github.com/do-gongil/manimgl-skill)
 Agent skill for explanatory animations with 3Blue1Brown's ManimGL (not Manim CE) — environment doctor → scene outline → pre-render frame snapshots → final render. Works with Claude Code, Codex, Copilot, and other Agent Skills clients.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -73,7 +73,7 @@ Agent skill for explanatory animations with 3Blue1Brown's ManimGL (not Manim CE)
 </td>
 <td width="50%" valign="top">
 
-#### ♟️ [Chess Opening Trainer](https://github.com/do-gongil/chess-opening-trainer)
+#### [Chess Opening Trainer](https://github.com/do-gongil/chess-opening-trainer)
 Study chess openings as move trees — opening previews as you play, explore/edit/drill modes, optional local Stockfish analysis, Korean/English UI. 52 openings (white 27 · black 25), saved in the browser, no install needed.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -86,13 +86,13 @@ Study chess openings as move trees — opening previews as you play, explore/edi
 </tr>
 </table>
 
-### 🚗 Autonomous Driving & Robotics
+### Autonomous Driving & Robotics
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🛣️ [HL FMA — VTD Simulation](https://github.com/do-gongil/IVH-VTD-controller)
+#### [HL FMA — VTD Simulation](https://github.com/do-gongil/IVH-VTD-controller)
 Autonomous driving controller for the VTD simulator, built from scratch — TCP lock-step at 20 Hz, OpenDRIVE HD map parsing, lane-level route planning, Pure Pursuit lateral control with speed profiles, and a behavior state machine.<br>
 🏆 **한라대학교 SW중심대학사업단장상 [장려상]**
 
@@ -105,7 +105,7 @@ Autonomous driving controller for the VTD simulator, built from scratch — TCP 
 </td>
 <td width="50%" valign="top">
 
-#### 🏎️ [AWS DeepRacer 2025](https://github.com/do-gongil/AWS-Deepracer)
+#### [AWS DeepRacer 2025](https://github.com/do-gongil/AWS-Deepracer)
 Optimal racing lines (coordinates, target speed, segment time) baked into the reward function for the qualifier (Spain) and final (Smile Speedway) tracks; reward from racing-line distance, speed gap, heading, and projected lap time.<br>
 🏆 **Qualifier 25th · Final 11th**
 
@@ -119,7 +119,7 @@ Optimal racing lines (coordinates, target speed, segment time) baked into the re
 <tr>
 <td width="50%" valign="top">
 
-#### 🚙 [AutoRace 2024](https://github.com/do-gongil/Autorace-COShow)
+#### [AutoRace 2024](https://github.com/do-gongil/Autorace-COShow)
 1/10-scale autonomous racing stack — sliding-window lane following, LiDAR-based cone slalom, blocker and rotary handling, and AR-marker lane selection, decided by one priority state machine without maps or localization.<br>
 🏆 **COSS 협의회장상 (4th of 20 teams)** · [News (전자신문)](https://www.etnews.com/20241125000390)
 
@@ -132,7 +132,7 @@ Optimal racing lines (coordinates, target speed, segment time) baked into the re
 </td>
 <td width="50%" valign="top">
 
-#### 🤖 [Mecanum AGV](https://github.com/do-gongil/mecanum-car-ros)
+#### [Mecanum AGV](https://github.com/do-gongil/mecanum-car-ros)
 ROS Noetic package for a mecanum-wheel AGV — IR line tracing with PID, ultrasonic obstacle stop, omnidirectional teleop, Gazebo simulation.
 
 ![ROS](https://img.shields.io/badge/ROS%20Noetic-22314E?style=flat-square&logo=ros&logoColor=white)
@@ -145,7 +145,7 @@ ROS Noetic package for a mecanum-wheel AGV — IR line tracing with PID, ultraso
 </tr>
 </table>
 
-### 👁️ Vision & Embedded
+### Vision & Embedded
 
 | Project | Description | Stack |
 |---|---|---|
@@ -153,7 +153,7 @@ ROS Noetic package for a mecanum-wheel AGV — IR line tracing with PID, ultraso
 | [**3D Object Reconstruction**](https://github.com/do-gongil/3D_Object_Reconstruction) *(fork)* | Multi-view RGB-D reconstruction — SIFT/ORB/LoFTR + RANSAC initial alignment, point-to-plane ICP, pose graph optimization — ported from RealSense D415 to Orbbec Gemini 335L | `Open3D` `OpenCV` `ICP` |
 | [**Screen Pair Finder**](https://github.com/do-gongil/pair-finder) | Captures a matching-game screen in real time, detects icons with HoughCircles, and rings the most similar pair via template matching | `OpenCV` `Template Matching` |
 
-## 🎓 Background
+## Background
 
 | Period | |
 |---|---|
@@ -162,7 +162,7 @@ ROS Noetic package for a mecanum-wheel AGV — IR line tracing with PID, ultraso
 | 2023.09 – 2025.02 | **Daelim AutoPilot** · Autonomous Driving Club |
 | 2020.03 – 2025.02 | **Daelim University College** · Div. of Automotive Engineering |
 
-## 🏆 Awards & Certifications
+## Awards & Certifications
 
 | Year | |
 |---|---|
